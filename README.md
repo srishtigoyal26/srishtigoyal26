@@ -44,11 +44,28 @@
 
 ### ✨ Highlighted Projects
 
-| Project | Description | Tech | Link |
-| :--- | :--- | :--- | :--- |
-| **StayHub** | Full-stack online property rental & hospitality platform with responsive listings. | HTML, CSS, JS, Node.js, SQL | [Repo](https://github.com/srishtigoyal26) |
-| **AI Smart Agriculture Assistant** | Web app for crop & plant disease assistance and smart farming features. | JavaScript, HTML, CSS, Python | [Repo](https://github.com/srishtigoyal26/Ai-smart-Agriculture-Assistant) |
-| **Project 3** | *Add a brief one-line description of your project.* | *Tech used* | [Repo](https://github.com/srishtigoyal26) |
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <h4>🏠 StayHub</h4>
+        <p>Full-stack online property rental & hospitality platform with responsive listings and booking workflows.</p>
+        <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Node.js</code> <code>SQL</code></p>
+        <a href="https://github.com/srishtigoyal26">
+          <img src="https://img.shields.io/badge/View%20Repo-2e1065?style=for-the-badge&logo=github&logoColor=C4B5FD" alt="StayHub Repo"/>
+        </a>
+      </td>
+      <td width="50%" valign="top">
+        <h4>🌱 AI Smart Agriculture Assistant</h4>
+        <p>Smart farming web app for crop recommendations, plant disease scanning, and weather insights.</p>
+        <p><code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>Python</code></p>
+        <a href="https://github.com/srishtigoyal26/Ai-smart-Agriculture-Assistant">
+          <img src="https://img.shields.io/badge/View%20Repo-2e1065?style=for-the-badge&logo=github&logoColor=C4B5FD" alt="AI Smart Agriculture Assistant Repo"/>
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
