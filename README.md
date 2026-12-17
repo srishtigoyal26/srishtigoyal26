@@ -1,28 +1,28 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:831843,50:db2777,100:f9a8d4&height=150&section=header&text=Srishti%20Goyal&fontSize=46&fontColor=ffffff&fontAlignY=45&desc=Computer%20Science%20Undergrad%20%7C%20Web%20Developer&descAlignY=68&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:2e1065,50:7c3aed,100:c4b5fd&height=150&section=header&text=Srishti%20Goyal&fontSize=46&fontColor=ffffff&fontAlignY=45&desc=Computer%20Science%20Undergrad%20%7C%20Web%20Developer&descAlignY=68&descSize=16" width="100%" />
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1300&color=F472B6&center=true&vCenter=true&width=520&lines=Designing+Clean+%26+Responsive+Web+Apps;Exploring+Full-Stack+%26+Data+Analytics;Always+Learning%2C+Always+Building+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1300&color=C4B5FD&center=true&vCenter=true&width=520&lines=Designing+Clean+%26+Responsive+Web+Apps;Exploring+Full-Stack+%26+Data+Analytics;Always+Learning%2C+Always+Building+%E2%9C%A8" alt="Typing SVG" />
   <br/>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VIEWS&color=ec4899&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VIEWS&color=7c3aed&style=flat-square" alt="Profile Views" />
 </div>
 
 <br/>
 
 <p align="center">
   <a href="YOUR_LINKEDIN_URL" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-500724?style=for-the-badge&logo=linkedin&logoColor=F9A8D4" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-2e1065?style=for-the-badge&logo=linkedin&logoColor=C4B5FD" alt="LinkedIn" />
   </a>
   <a href="YOUR_INSTAGRAM_URL" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-500724?style=for-the-badge&logo=instagram&logoColor=F9A8D4" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-2e1065?style=for-the-badge&logo=instagram&logoColor=C4B5FD" alt="Instagram" />
   </a>
   <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-500724?style=for-the-badge&logo=gmail&logoColor=F9A8D4" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-2e1065?style=for-the-badge&logo=gmail&logoColor=C4B5FD" alt="Email" />
   </a>
 </p>
 
 <br/>
 
-### 🌸 About Me
+### 💜 About Me
 - 🎓 **Education:** B.Tech in Computer Science & Engineering (2023–2027) at Gateway Institute of Engineering and Technology.
 - 💻 **Focus:** Front-end & full-stack web development, problem solving, and clean UI design.
 - 🌱 **Currently Exploring:** Modern JavaScript frameworks, backend APIs, and data analytics.
@@ -35,9 +35,9 @@
 <div align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,py,java,cs,nodejs,express,react,git,github,vscode&theme=dark&perline=6" alt="Tech Stack" />
   <br/><br/>
-  <img src="https://img.shields.io/badge/SQL-500724?style=for-the-badge&logo=mysql&logoColor=F9A8D4" alt="SQL" />
-  <img src="https://img.shields.io/badge/Power%20BI-500724?style=for-the-badge&logo=powerbi&logoColor=FBCFE8" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Canva-500724?style=for-the-badge&logo=canva&logoColor=F9A8D4" alt="Canva" />
+  <img src="https://img.shields.io/badge/SQL-2e1065?style=for-the-badge&logo=mysql&logoColor=C4B5FD" alt="SQL" />
+  <img src="https://img.shields.io/badge/Power%20BI-2e1065?style=for-the-badge&logo=powerbi&logoColor=DDD6FE" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Canva-2e1065?style=for-the-badge&logo=canva&logoColor=C4B5FD" alt="Canva" />
 </div>
 
 ---
@@ -55,12 +55,12 @@
 ### 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark&bg_color=0d1117&title_color=f472b6&icon_color=f9a8d4&text_color=fce7f3&border_color=9d174d" height="155" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=dark&bg_color=0d1117&title_color=f472b6&text_color=fce7f3&border_color=9d174d" height="155" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark&bg_color=0d1117&title_color=c4b5fd&icon_color=a78bfa&text_color=ede9fe&border_color=5b21b6" height="155" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=dark&bg_color=0d1117&title_color=c4b5fd&text_color=ede9fe&border_color=5b21b6" height="155" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=dark&background=0d1117&border=9d174d&ring=f472b6&fire=ec4899&currStreakLabel=f9a8d4&sideLabels=fce7f3&dates=f472b6" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=dark&background=0d1117&border=5b21b6&ring=a78bfa&fire=c4b5fd&currStreakLabel=c4b5fd&sideLabels=ede9fe&dates=a78bfa" alt="GitHub Streak" />
 </p>
 
 <p align="center">
@@ -70,5 +70,5 @@
 <br/>
 
 <p align="center">
-  <i>Thanks for visiting! Let's build something awesome together.</i> 💖
+  <i>Thanks for visiting! Let's build something awesome together.</i> ✨
 </p>
