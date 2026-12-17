@@ -3,7 +3,7 @@
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1300&color=C4B5FD&center=true&vCenter=true&width=520&lines=Designing+Clean+%26+Responsive+Web+Apps;Exploring+Full-Stack+%26+Data+Analytics;Always+Learning%2C+Always+Building+%E2%9C%A8" alt="Typing SVG" />
   <br/>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VIEWS&color=7c3aed&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=srishtigoyal26&label=PROFILE%20VIEWS&color=7c3aed&style=flat-square" alt="Profile Views" />
 </div>
 
 <br/>
@@ -46,25 +46,25 @@
 
 | Project | Description | Tech | Link |
 | :--- | :--- | :--- | :--- |
-| **StayHub** | Full-stack online property rental & hospitality platform with responsive listings. | HTML, CSS, JS, Node.js, SQL | [Repo](https://github.com/YOUR_GITHUB_USERNAME) |
-| **Project 2** | *Add a brief one-line description of your project.* | *Tech used* | [Repo](https://github.com/YOUR_GITHUB_USERNAME) |
-| **Project 3** | *Add a brief one-line description of your project.* | *Tech used* | [Repo](https://github.com/YOUR_GITHUB_USERNAME) |
+| **StayHub** | Full-stack online property rental & hospitality platform with responsive listings. | HTML, CSS, JS, Node.js, SQL | [Repo](https://github.com/srishtigoyal26) |
+| **AI Smart Agriculture Assistant** | Web app for crop & plant disease assistance and smart farming features. | JavaScript, HTML, CSS, Python | [Repo](https://github.com/srishtigoyal26/Ai-smart-Agriculture-Assistant) |
+| **Project 3** | *Add a brief one-line description of your project.* | *Tech used* | [Repo](https://github.com/srishtigoyal26) |
 
 ---
 
 ### 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark&bg_color=0d1117&title_color=c4b5fd&icon_color=a78bfa&text_color=ede9fe&border_color=5b21b6" height="155" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=dark&bg_color=0d1117&title_color=c4b5fd&text_color=ede9fe&border_color=5b21b6" height="155" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=srishtigoyal26&show_icons=true&theme=dark&bg_color=0d1117&title_color=c4b5fd&icon_color=a78bfa&text_color=ede9fe&border_color=5b21b6" height="155" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=srishtigoyal26&layout=compact&theme=dark&bg_color=0d1117&title_color=c4b5fd&text_color=ede9fe&border_color=5b21b6" height="155" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=dark&background=0d1117&border=5b21b6&ring=a78bfa&fire=c4b5fd&currStreakLabel=c4b5fd&sideLabels=ede9fe&dates=a78bfa" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=srishtigoyal26&theme=dark&background=0d1117&border=5b21b6&ring=a78bfa&fire=c4b5fd&currStreakLabel=c4b5fd&sideLabels=ede9fe&dates=a78bfa" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_GITHUB_USERNAME&theme=github_dark" width="90%" alt="Activity Summary" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=srishtigoyal26&theme=github_dark" width="90%" alt="Activity Summary" />
 </p>
 
 <br/>
