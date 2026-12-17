@@ -9,13 +9,13 @@
 <br/>
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL" target="_blank">
+  <a href="https://www.linkedin.com/in/srishti-goyal-4a10182b1/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-2e1065?style=for-the-badge&logo=linkedin&logoColor=C4B5FD" alt="LinkedIn" />
   </a>
-  <a href="YOUR_INSTAGRAM_URL" target="_blank">
+  <a href="https://www.instagram.com/srishti_.26" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-2e1065?style=for-the-badge&logo=instagram&logoColor=C4B5FD" alt="Instagram" />
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:srishtigoyal60@gmail.com">
     <img src="https://img.shields.io/badge/Email-2e1065?style=for-the-badge&logo=gmail&logoColor=C4B5FD" alt="Email" />
   </a>
 </p>
