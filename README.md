@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:2e1065,50:7c3aed,100:c4b5fd&height=150&section=header&text=Srishti%20Goyal&fontSize=46&fontColor=ffffff&fontAlignY=45&desc=Computer%20Science%20Undergrad%20%7C%20Web%20Developer&descAlignY=68&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:2e1065,50:7c3aed,100:c4b5fd&height=150&section=header&text=Srishti%20Goyal&fontSize=46&fontColor=ffffff&fontAlignY=45&desc=Computer%20Science%20Undergrad%20%7C%20Web%20Developer&descAlignY=68&descSize=16&animation=fadeIn" width="100%" />
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1300&color=C4B5FD&center=true&vCenter=true&width=520&lines=Designing+Clean+%26+Responsive+Web+Apps;Exploring+Full-Stack+%26+Data+Analytics;Always+Learning%2C+Always+Building+%E2%9C%A8" alt="Typing SVG" />
   <br/>
